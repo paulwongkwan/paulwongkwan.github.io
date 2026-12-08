@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeloCast — Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #090e1a;
+            color: #f8fafc;
+            line-height: 1.65;
+            margin: 0;
+            padding: 32px 16px;
+        }
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            background: #111827;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 32px;
+        }
+        h1 { color: #10b981; margin-top: 0; }
+        h2 { color: #38bdf8; margin-top: 28px; font-size: 1.15rem; }
+        a { color: #10b981; }
+        code { background: #1e293b; padding: 2px 6px; border-radius: 6px; font-size: 0.9em; }
+        .meta { color: #94a3b8; font-size: 0.92rem; margin-bottom: 24px; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>VeloCast Privacy Policy</h1>
+    <p class="meta">
+        <strong>Effective Date:</strong> December 8, 2026 &bull;
+        <strong>Package:</strong> <code>com.mememe.velocast</code> &bull;
+        <a href="https://github.com/paulwongkwan/VeloCast">GitHub Repository</a>
+    </p>
+
+    <h2>1. Overview</h2>
+    <p>VeloCast (<em>Smart Wind &amp; Rain Windows for Cyclists and Runners</em>) is a <strong>100% client-side, serverless</strong> Android application. We do not operate any backend servers, do not require user accounts, and do not collect, sell, or share personal information.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <ul>
+        <li><strong>Saved Commute Routes &amp; Waypoints:</strong> Route names, origin/destination coordinates, optional waypoints, encoded polylines, and activity mode (<code>Cycling</code> or <code>Running</code>) stored locally in Room.</li>
+        <li><strong>App Preferences:</strong> Language selection, wind speed unit, rain sensitivity threshold, and an optional user-supplied regional weather API key stored in local <code>SharedPreferences</code>.</li>
+        <li><strong>Widget Snapshot:</strong> Latest readiness summary cached locally for the Jetpack Glance home screen widget.</li>
+    </ul>
+    <p>You can delete any route inside the app at any time, or remove all local data by clearing app storage or uninstalling VeloCast.</p>
+
+    <h2>3. Third-Party APIs Used</h2>
+    <p>To provide map tiles, place search, route geometry, and weather forecasts without a custom backend, VeloCast sends only the geographic coordinates or search query required for the request directly from your device to:</p>
+    <ul>
+        <li><strong>OpenStreetMap Tile Servers</strong> (<code>tile.openstreetmap.org</code>) &mdash; map rendering.</li>
+        <li><strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) &mdash; optional place/address search.</li>
+        <li><strong>OSRM</strong> (<code>router.project-osrm.org</code>) &mdash; cycling/running route polylines.</li>
+        <li><strong>Open-Meteo</strong> (<code>api.open-meteo.com</code>) &mdash; 15-minute wind &amp; precipitation forecasts.</li>
+        <li><strong>KNMI Open Data (Optional)</strong> &mdash; only if you provide your own KNMI API key in Settings.</li>
+    </ul>
+    <p>VeloCast never attaches advertising IDs, device identifiers, or user tracking tokens to any network request.</p>
+
+    <h2>4. Analytics, Ads, and Tracking</h2>
+    <p>VeloCast contains <strong>zero</strong> analytics SDKs, <strong>zero</strong> crash-reporting trackers, and <strong>zero</strong> advertisements.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>VeloCast does not knowingly collect any personal information from anyone, including children under 13.</p>
+
+    <h2>6. Contact</h2>
+    <p>Questions about this Privacy Policy can be submitted via GitHub Issues: <a href="https://github.com/paulwongkwan/VeloCast/issues">github.com/paulwongkwan/VeloCast/issues</a>.</p>
+</main>
+</body>
+</html>
